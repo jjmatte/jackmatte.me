@@ -32,4 +32,5 @@ WebSockets, backed by a Ruby on Rails API over Azure SQL.
 ## My role
 
 I build features across the front end and API: data grids, forms, workflows, and
-the integrations that keep everything in sync.
+the integrations that keep everything in sync. I also helped move the API from
+Node to Ruby on Rails.
